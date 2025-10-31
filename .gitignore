@@ -1,0 +1,24 @@
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+*.class
+__pycache__/
+*.pyc
+
+# Build folders
+bin/
+build/
+Debug/
+Release/
+
+# OS files
+.DS_Store
+Thumbs.db
